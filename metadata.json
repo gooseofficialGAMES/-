@@ -1,0 +1,6 @@
+{
+  "name": "BloxVerse 3D",
+  "description": "3D многопользовательская игровая песочница в стиле Roblox с 3 игровыми режимами (Rainbow Obby, Laser Arena, Island Tycoon), кастомизацией аватара, магазином скинов и системой аккаунтов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
